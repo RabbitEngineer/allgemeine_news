@@ -1,0 +1,95 @@
+{
+  "tldr": [
+    "Frankfurt rechnet 2027 trotz Rekordeinnahmen mit einem Defizit von 325 Millionen Euro und fordert Sparmaßnahmen.",
+    "Eine Frankfurter Ausstellung zeigt erstmals in Deutschland rätselhafte keltische Funde vom Schweizer Berg Mormont.",
+    "Zum Weihnachtsmarkt gibt es Sonderfahrten mit der Mainfähre; konkrete Abfahrtszeiten nennt der Beitrag nicht."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [
+      {
+        "title": "Mit der Mainfähre zum Frankfurter Weihnachtsmarkt",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXZNZmVfRnFnYkFrcUJFZlVIUE9aT2RuV0p5RVVfWW1ZajBEcFZudEZDZ09mbkFnRFo4WkR5LWd1QUQwZGZuTWtPZlRobjNEeV9hbF9JdTU0SkRnOGFVNFRuSjBIajlnZWVBNFo2dHMtNGZKT2Nqbi16Z1dkTGFMTkY3UjNnYk81Uk5lbXQ4OEowdFNJcUZ0M3ZKc3RJSWlLd2xMTFFMU3E2WkI5UE5BNFlseHhVOWNEb2hhRg?oc=5",
+        "tag": "fest",
+        "horizon": "aktuell",
+        "summary": "Fährmann Sven Junghans bietet seit 2016 Sonderfahrten mit der „Walter Kolb“ zum Frankfurter Weihnachtsmarkt an.",
+        "why": "Die Fähre ist eine Alternative zu vollen Bahnen und der Parkplatzsuche; für Abfahrtszeiten und Verfügbarkeit ist eine aktuelle Prüfung nötig.",
+        "source": "FAZ"
+      }
+    ],
+    "also": [
+      {
+        "title": "Übersicht zu Öffnungszeiten und Programm des Frankfurter Weihnachtsmarkts",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY2JJTm5HZENla2FRT0gzMnozV0E5ckRhbHplVFczLU1yRmREb09BLTdaZktsTHhiNVltTnhzZkhQRTRRdEQ0NDVyU001TnFFMnJXOGJrWkFrOGctR1pWTDNXRWRfSXoxbVVzdElPZng2RjZjdzI2M3ZKU1hkenpfRV9GZWxranB5OHJqcGhpNVNHMlZLTXhPWUd3andJS1Fzb1Bsa1hfTGZKTlJ2ekJ5QU5mcV9mVGdIVmtVd1dxOGJBbzh5aHFraTNfLUV2d1Vaejd5SHZRMzgzbVk?oc=5",
+        "horizon": "aktuell",
+        "summary": "Der Beitrag gibt einen Überblick über Öffnungszeiten und Programm des Frankfurter Weihnachtsmarkts 2026.",
+        "source": "Augsburger Allgemeine"
+      }
+    ]
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurt plant für 2027 ein Defizit von 325 Millionen Euro",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-kaemmerin-legt-nicht-genehmigungsfaehigen-haushaltsentwurf-2027-vor-201755670.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Frankfurt rechnet trotz erwarteter Rekordeinnahmen mit einem Defizit von 325 Millionen Euro. Für 2027 sind Ausgaben von mehr als sechs Milliarden Euro vorgesehen; ein Haushaltssicherungskonzept ist nötig.",
+        "why": "Die Stadt muss sparen, doch welche Angebote oder Leistungen davon betroffen sein könnten, ist bislang nicht konkretisiert.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Frankfurter Ausstellung zeigt erstmals keltische Funde vom Berg Mormont",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/sensationelle-kelten-funde-aus-der-schweiz-in-frankfurter-ausstellung-201741891.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Eine Frankfurter Ausstellung präsentiert erstmals in Deutschland keltische Funde vom Schweizer Berg Mormont, deren Bedeutung weiterhin rätselhaft ist.",
+        "why": "Die Funde bieten ein besonderes Ausflugsziel in Frankfurt; Laufzeit und Besuchszeiten sind im vorliegenden Auszug nicht genannt.",
+        "source": "FAZ Frankfurt"
+      }
+    ],
+    "also": [
+      {
+        "title": "Platz in Niederrad wird umgestaltet und soll im April eröffnen",
+        "url": "https://www.fnp.de/frankfurt/kirchenplatz-in-niederrad-kostet-180-000-euro-und-soll-leben-in-den-stadtteil-bringen-94627803.html",
+        "horizon": "monate",
+        "summary": "Die Umgestaltung des Kirchenplatzes in der Gerauer Straße kostet 180.000 Euro; neun Bäume sind bereits gepflanzt, die Eröffnung ist für April geplant.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Matthäuskirche soll erhalten bleiben",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV05ncTJrbk5TSlQ1dk5HZnJNOFNXcXFiTzRDRG90aEZETlpSRlhtWURGOF8zZ0tEMHA4SGdFREdTQ0ktS2lqMlVSVFBfUEFGcXQxQ0ZlRnZSUk1lc2wtY0YxU0FkZ1otUEVfZ1FKV2lKLWtvenlPTmx1alJmRGRNU1JEUFhXeHd5OXpLR1JQWmp6Vl9GVk1LVXJRTGVSUGhlcjdxQ1QySzBfamFqcmJMeWxZNVRXOTdLVW9jRXdlRmp4NDlFWXVsWTluYXVOMTR2eVE?oc=5",
+        "horizon": "aktuell",
+        "summary": "Die Matthäuskirche in Frankfurt wird nach einem Bericht des Journal Frankfurt nicht abgerissen.",
+        "source": "Journal Frankfurt"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": [
+      {
+        "title": "Deutsche Firmen halten trotz Gegenwinds an China fest",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzVXd2VWRzBINEpTTnhhZEVrd2oxNEd5THRVdDFHclI3aEFURk40MFU3SFdnN3NDRC1kUUNCZlE1c3M5V2pnX2ZtbVdiTEt3MmgtaXJlWjNNUWROME13dkx5bWFWN095anczR2t2anNUOFVnREdNak43UWRwYk80RW9qWEc4NE5jZVpKMzM0cHd5VTdQbXlBWm8zc05qandlUk8xVllnZWxiaGM?oc=5",
+        "horizon": "aktuell",
+        "summary": "Der Beitrag berichtet, dass deutsche Unternehmen trotz Gegenwinds weiter auf China setzen; konkrete Firmen, Standorte oder Personalpläne nennt der vorliegende Auszug nicht.",
+        "source": "Aachener Zeitung"
+      }
+    ]
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
