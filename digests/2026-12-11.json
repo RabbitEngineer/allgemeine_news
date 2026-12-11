@@ -1,0 +1,106 @@
+{
+  "tldr": [
+    "Für Samstag sind in Frankfurt Proteste mit bis zu etwa 1.000 Teilnehmenden angekündigt; mit einem größeren Polizeieinsatz ist zu rechnen.",
+    "Uber Eats und Toom liefern in Frankfurt rund 7.000 Baumarktartikel innerhalb von 90 Minuten.",
+    "In Peking ist eine international ausgeschriebene SRE-Stelle bei Grab offen, die Englisch nennt."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [
+      {
+        "title": "ZZ Top kündigen Deutschland-Konzerte für 2027 an",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uMmtJdHZDbUZkWDhyLTV0UlJYRjFrVnFxaTNPVFhUQm93SDIyaXlfcDlJa1VtV0plSlNmcXliM1Zaa0RRSkVaR296cTE2clNoai1vUVpCcnNsUG1WQnR3c2YybGlaTHpHVkNEYVhfS0xtOHRISGZtenBxeUI3Rm8?oc=5",
+        "tag": "konzert",
+        "horizon": "monate",
+        "summary": "Der Beitrag kündigt ZZ-Top-Auftritte in Deutschland für 2027 an. Konkrete Termine, Städte, Hallen und Vorverkaufsdaten gehen aus den vorliegenden Angaben nicht hervor.",
+        "why": "Der internationale Rockname könnte eine Reise zu einem Konzert lohnen; für eine Planung fehlen bislang aber Ort, Datum und Kartenstart.",
+        "source": "Rolling Stone"
+      }
+    ],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [
+      {
+        "title": "Hyrox Frankfurt zieht an vier Tagen 20.000 Athleten an",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXJna0pPTWJQM0pXamRSSTBla2JJMjFtQ2dJT29rU0lUNG40RDZFZWd5UXFtalV5bnItcFB0R3hiQXZFeDVEU0N5SDAxME1xMU1Ld1ZGQm5UMUdjZmtQWFd0WVFYQjFFUzNJeDlvWlI5eDF5Qk1hZk5mYjRCcGRUWVBMM3ZOX1hDVFBJSVNkTG90Y24xdEJWVTZPUTNHRTFvakNuag?oc=5",
+        "tag": "fest",
+        "horizon": "aktuell",
+        "summary": "Der Hyrox-Wettkampf in der Frankfurter Messe zieht über vier Tage 20.000 Athletinnen und Athleten an; 2022 waren es noch 1.000.",
+        "why": "Das Großereignis läuft derzeit auf dem Messegelände; wer dort unterwegs ist, sollte mit vielen Teilnehmenden und entsprechendem Besucheraufkommen rechnen.",
+        "source": "fnp.de"
+      }
+    ],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurt bereitet sich auf Proteste am Samstag vor",
+        "url": "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v3,demos-hessen-100.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Für Samstag sind in Frankfurt Proteste gegen Sozialabbau und eine mögliche Wehrpflicht sowie gegen Rechtsextremismus angekündigt. Die Polizei bereitet sich auf einen Großeinsatz vor; erwartet werden bis zu etwa 1.000 Teilnehmende.",
+        "why": "Wer am Samstag in der Innenstadt unterwegs ist, sollte mit Demonstrationszügen, erhöhtem Polizeiaufkommen und möglichen Verzögerungen rechnen.",
+        "source": "hessenschau.de"
+      },
+      {
+        "title": "Toom und Uber Eats liefern Baumarktartikel in Frankfurt per App",
+        "url": "https://www.fr.de/frankfurt/baumarkt-lieferung-in-frankfurt-uber-eats-und-toom-starten-neuen-service-94633536.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Uber Eats und Toom bieten in Frankfurt rund 7.000 Heimwerker- und Gartenartikel zur Lieferung an; die Zustellung soll innerhalb von 90 Minuten erfolgen.",
+        "why": "Kleinere Reparaturen oder Gartenarbeiten lassen sich damit kurzfristig erledigen, ohne selbst zum Baumarkt zu fahren.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Fernwärme-Arbeiten am Frankfurter Zoo beginnen und dauern zweieinhalb Jahre",
+        "url": "https://www.fr.de/frankfurt/bauarbeiten-rund-um-den-zoo-erdferkel-irmo-braucht-warm-94635151.html",
+        "horizon": "aktuell",
+        "summary": "Rund um den Frankfurter Zoo haben zweieinhalbjährige Arbeiten für die Fernwärmeversorgung begonnen; der nachhaltige Nutzen soll erst später eintreten.",
+        "source": "Frankfurter Rundschau"
+      },
+      {
+        "title": "Goethe-Universität zieht umstrittenes Sparkonzept zurück",
+        "url": "https://www.hessenschau.de/gesellschaft/goethe-uni-frankfurt-praesidium-zieht-sparkonzept-nach-protesten-zurueck-v1,uni-frankfurt-ruecknahme-reformplaene-100.html",
+        "horizon": "aktuell",
+        "summary": "Nach Protesten von Studierenden und Lehrenden hat das Präsidium der Goethe-Universität sein geplantes Struktur- und Sparkonzept zurückgezogen; der finanzielle Sparzwang bleibt bestehen.",
+        "source": "hessenschau.de"
+      },
+      {
+        "title": "Nordend-Umfrage spricht sich für mehr Grün an Berger Straße und Merianplatz aus",
+        "url": "https://www.fr.de/frankfurt/wunsch-nach-mehr-gruen-fuer-berger-strasse-und-merianplatz-94634973.html",
+        "horizon": "monate",
+        "summary": "Eine Umfrage des Projekts „Green it up!“ befürwortet eine Aufwertung des Quartiers; erste Aktionen sind für das kommende Jahr geplant.",
+        "source": "Frankfurter Rundschau"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [
+      {
+        "title": "Senior Site Reliability Engineer bei Grab in Peking",
+        "url": "https://jobs.smartrecruiters.com/Grab/744000166576579",
+        "tag": "stelle",
+        "horizon": "aktuell",
+        "summary": "Grab sucht in Peking einen Senior Site Reliability Engineer auf Associate-Erfahrungsstufe. Die international ausgeschriebene Stelle nennt Englisch.",
+        "why": "Die internationale Ausschreibung und die ausdrücklich genannte Arbeitssprache Englisch passen gut zu den Sprachkenntnissen; SRE liegt zudem nahe am DevOps-Schwerpunkt.",
+        "source": "Grab"
+      }
+    ],
+    "also": []
+  }
+}
