@@ -1,0 +1,83 @@
+{
+  "tldr": [
+    "Die ABG hat am Rebstockpark 134 Wohnungen fertiggestellt; über deren Vermarktung nennt die Meldung keine Angaben.",
+    "Am Flughafen Frankfurt gilt der neue Winterflugplan mit weniger Verbindungen, aber auch neuen Langstreckenzielen.",
+    "Am Sonntag, 13. Dezember, verbindet eine historische Straßenbahn Frankfurter Weihnachtsmärkte."
+  ],
+  "immobilien": {
+    "top": [
+      {
+        "title": "ABG stellt 134 Wohnungen am Rebstockpark fertig",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-abg-chef-junker-verabschiedet-sich-mit-134-neuen-wohnungen-accg-201767224.html",
+        "tag": "fertig",
+        "horizon": "aktuell",
+        "summary": "Die städtische ABG hat 134 Wohnungen am Rebstockpark fertiggestellt. In dem Baugebiet sind nur noch wenige Grundstücke frei.",
+        "why": "Das erweitert den Frankfurter Wohnungsbestand, sagt aber noch nichts darüber aus, ob oder wann Wohnungen zur Miete oder zum Kauf angeboten werden.",
+        "source": "FAZ Frankfurt"
+      }
+    ],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [
+      {
+        "title": "Historische Straßenbahn fährt am 13. Dezember zu Frankfurter Weihnachtsmärkten",
+        "url": "https://www.fr.de/frankfurt/fechenheim-ort116672/weihnachtsmarkt-express-frankfurt-historische-bahnen-im-advent-94635670.html",
+        "tag": "fest",
+        "horizon": "aktuell",
+        "summary": "Am dritten Advent, Sonntag, 13. Dezember, fährt der Weihnachtsmarkt-Express mit historischen Straßenbahnen durch Frankfurt; die Quelle nennt Informationen zu Routen und Tickets.",
+        "why": "Wer am Sonntag mehrere Weihnachtsmärkte besuchen möchte, kann die Sonderfahrten als Ausflug nutzen und sollte Route sowie Ticketbedingungen vorab prüfen.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurter Flughafen fährt im Winter mit weniger Verbindungen",
+        "url": "https://www.fnp.de/frankfurt/flughafen-frankfurt-streicht-fluege-neuer-winterflugplan-gilt-94635647.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Am Flughafen Frankfurt gilt der neue Winterflugplan: Einige Ziele entfallen, Verbindungen werden ausgedünnt, zugleich kommen neue Langstreckenziele hinzu.",
+        "why": "Bei einer Reise ab Frankfurt lohnt sich ein Blick auf den konkreten Flugplan, weil Ziele gestrichen oder seltener bedient werden können.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Entscheidung zum Grundstück für Frankfurts neues Schauspielhaus vertagt",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-spd-warnt-vor-verzoegerungen-beim-neubau-der-staedtischen-buehnen-accg-201766185.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Das Stadtparlament hat nicht über den Erwerb eines Grundstücks für das neue Schauspielhaus entschieden. Die SPD warnt vor weiteren Verzögerungen beim Neubau der Städtischen Bühnen.",
+        "why": "Das Vorhaben bleibt ein wichtiges, aber noch offenes Kulturprojekt; mit einem zeitnahen Fortschritt ist nach dieser Meldung nicht zu rechnen.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Lärmschutzwand an der Pestalozzischule wird nicht gebaut",
+        "url": "https://www.fnp.de/frankfurt/pestalozzischule-laermschutzwand-bringt-nur-dezibel-stadt-kippt-projekt-94635036.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Die geplante Lärmschutzwand für die Pestalozzischule im Riederwald ist vom Tisch, weil sie den Lärm laut Planung nur um 0,3 Dezibel senken würde. Stattdessen soll der Schulhof entsiegelt werden; dem Grünflächenamt fehlen dafür jedoch Kapazitäten.",
+        "why": "Für Anwohner im Riederwald bedeutet das: Die Wand kommt nicht, und auch die als Alternative geplante Entsiegelung ist wegen fehlender Kapazitäten noch ungewiss.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ],
+    "also": []
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
