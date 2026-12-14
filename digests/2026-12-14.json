@@ -1,0 +1,72 @@
+{
+  "tldr": [
+    "Frankfurt hat das Heizkraftwerk West von Kohle auf Gas umgestellt; die Anlage versorgt laut Bericht 50.000 Haushalte.",
+    "In der Silvesternacht gilt ein Feuerwerksverbot auf vier Brücken und am Mainufer.",
+    "Fernwärme-Arbeiten im Ostend und am Zoo sollen sich über mehrere Jahre erstrecken; der Zoo bleibt geöffnet."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurt nimmt neues Gaskraftwerk für 50.000 Haushalte in Betrieb",
+        "url": "https://www.fnp.de/frankfurt/mainova-nimmt-gaskraftwerk-in-betrieb-350-millionen-fuer-50-000-haushalte-94639170.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Das Heizkraftwerk West wurde für 350 Millionen Euro von Kohle auf Gas umgerüstet und ist nun in Betrieb. Die Anlage soll 50.000 Haushalte versorgen.",
+        "why": "Das Kraftwerk sichert einen Teil der Frankfurter Energieversorgung; für Haushalte ändert sich dadurch zunächst nichts, der Wechsel weg von Kohle bleibt aber mit Blick auf den Klimaschutz relevant.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Feuerwerk an vier Frankfurter Brücken und am Mainufer verboten",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-weiter-verbotszone-fuer-feuerwerk-an-silvester-aus-201773617.html",
+        "tag": "news",
+        "horizon": "wochen",
+        "summary": "Frankfurt weitet das Feuerwerksverbot für die Silvesternacht auf vier Brücken und das Mainufer aus.",
+        "why": "Wer dort Silvester feiert, muss auf Böller und Raketen verzichten und sollte die Verbotszonen bei der Planung des Abends berücksichtigen.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Fernwärme-Ausbau im Ostend und am Zoo dauert bis mindestens 2029",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/fernwaermeanschluss-fuer-zoo-frankfurt-baustellen-bis-mindestens-2029-accg-201767321.html",
+        "tag": "news",
+        "horizon": "monate",
+        "summary": "Der Frankfurter Zoo und Teile des Ostends sollen in den kommenden Jahren ans Fernwärmenetz angeschlossen werden; die Arbeiten bringen laut Bericht Baustellen bis mindestens 2029. Der Zoo bleibt währenddessen geöffnet.",
+        "why": "Wer im Ostend unterwegs ist, sollte sich auf länger andauernde Bauarbeiten einstellen; ein Zoobesuch bleibt weiterhin möglich.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Für das Steinerne Haus gibt es noch keinen Sanierungsplan",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/steinernes-haus-in-frankfurt-steht-noch-auf-jahre-leer-accg-201767847.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Acht Jahre nach der Schließung der Gaststätte in der Frankfurter Altstadt sucht die Stadt weiter nach einer neuen Nutzung und erstellt zunächst ein Sanierungskonzept.",
+        "why": "Eine Wiedereröffnung ist nicht absehbar; wer auf eine baldige neue Nutzung des markanten Altstadthauses hofft, muss sich weiter gedulden.",
+        "source": "FAZ Frankfurt"
+      }
+    ],
+    "also": []
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
