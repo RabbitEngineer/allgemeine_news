@@ -1,41 +1,41 @@
 {
   "tldr": [
-    "Der Frankfurter Weihnachtsmarkt läuft; ein aktueller Beitrag bündelt Öffnungszeiten und Programm.",
-    "Für den Porsche Tennis Grand Prix 2027 haben Mirra Andreeva und Linda Noskova gemeldet, ein Termin oder Vorverkaufsstart ist noch nicht genannt.",
-    "Frankfurts Haushaltsentwurf für 2027 weist ein Defizit von 325 Millionen Euro aus; über mögliche Einsparungen wird weiter beraten."
+    "Bruno Mars hat ein zusätzliches Stadionkonzert in Frankfurt für 2027 angekündigt; Datum und Vorverkaufsstart fehlen im Kandidatentext.",
+    "Der Frankfurter Flughafen rechnet in den Weihnachtsferien mit rund drei Millionen Fluggästen; zugleich sorgte ein A5-Unfall am Morgen für mehr als 20 Kilometer Stau.",
+    "Für die Jobsuche in Peking gibt es eine international ausgeschriebene Backend-Stelle bei Grab, die Englisch erwähnt."
   ],
   "immobilien": {
     "top": [],
     "also": []
   },
   "events": {
-    "top": [],
+    "top": [
+      {
+        "title": "Bruno Mars kündigt zusätzliches Stadionkonzert in Frankfurt für 2027 an",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzhvalBCc2ZJaWh1VnVXVVM3TWFrRlE3bl94cmJackpaVUstLU9pMHdxREVkWndaZ3MwbDE5WFpFS1F5WnhnNmxEeTZjN2xqRTZ5eWdMQjlBbWlLVkxOazFBaDVhNU9QVDV5aGhOZUdlSWoyNkxVT1BUZ1BEdkxFRnBOZlo1RjBYcWxUUzFLMnhxUHJLWXN0dFFEcjVwZGdsTEE?oc=5",
+        "tag": "konzert",
+        "horizon": "monate",
+        "summary": "Bruno Mars erweitert seine „The Romantic Tour 2027“ um einen Stadiontermin in Frankfurt. Der Kandidatentext nennt weder das genaue Konzertdatum noch Halle oder Vorverkaufsstart.",
+        "why": "Für einen der internationalen Top-Acts lohnt es sich, die konkreten Termindetails und den Vorverkauf im Blick zu behalten; derzeit lässt sich noch kein Kartenkauf planen.",
+        "source": "Ticketmaster DE Blog"
+      }
+    ],
     "also": []
   },
   "sport": {
-    "top": [
-      {
-        "title": "Andreeva und Noskova melden für den Porsche Tennis Grand Prix 2027",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzBPUGVIOS1JbXg4VWVSWVhHbk5JdWVwVF9LNHp0enVtWkNKa012U3FVeDlvd09VbUo3MGphNjc0d3ZIX2xva0tnZDRYclU0SHA1UFRoU0VoV05WQTcybHNEVWhySmJCb2kzdXVwTzJDRG5uVVBEMzZTcTczbjNNd0xONE83dE5uSnFjX0p0dkFqUlBIQm8tS1hQaFFyWlY3SE1uWHJHWkxTQnhVaVZBc2RlTDBzUGZoUTRnRnRoMGpNZw?oc=5",
-        "tag": "tennis",
-        "horizon": "monate",
-        "summary": "Mirra Andreeva und Linda Noskova haben für den Porsche Tennis Grand Prix 2027 in Stuttgart gemeldet; ein genauer Turniertermin und Angaben zum Vorverkauf fehlen.",
-        "why": "Die frühen Zusagen machen das Turnier für eine Fahrt nach Stuttgart interessant; für die Planung fehlen noch Termin- und Ticketinformationen.",
-        "source": "tennis.de"
-      }
-    ],
+    "top": [],
     "also": []
   },
   "messen": {
     "top": [
       {
-        "title": "Frankfurter Weihnachtsmarkt: Beitrag zu Öffnungszeiten und Programm",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLW8xNGRzTVBJWTExaE9kdnFVek1RVmJQZy0xV1VCOURwa1JOR3k3OTJSMUdLUk9XVkh2ZVJKOFJPR2RuMG0yc1B2VFEtOUwxbzFrT2NFNFRtdERCdUY2M3VGS2NsQkJYOUh5cE1rbmVFYnowSU1iMUE5V1dSNTd2SnNLT2hmTldJN0MyOFJzWnNNcHRCZDBXRVVhRWxmM3N3Z0wzUFBvQlROUkFjU19SeU1SX1ZuTnVDS0M5NjJMNHk3U0RWbzRpZTEtNW9qTE1Nak1pMmNJa2tBZS1n?oc=5",
+        "title": "J.P. Morgan Corporate Challenge findet am 2. Juni 2027 statt",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDY3TjVORzRZZFZTR3lQQ25hVW9mMjJycEVzQW9vQmRLT3ZmYllHdXFkdXBmcWV4X2oyYVU5NUZVUWtidE5MeWc2eW5lRm5JUWNjcHhfWVB3X1puTmc2dmh0ZjZwMk5TRU5LVWhtZkFPSnhyMnlBMXBfWFVJV3Rnb3o1VnNLWGNlRWRFVTFWXzBxeEZtNzFJOXRpMURZSTE5ZXliWDY3Q0x4Y0VTRVpmRnlFQTZfZndyYm5UUkxPd0VLVHEyek9SazEzYzlSSTg?oc=5",
         "tag": "fest",
-        "horizon": "aktuell",
-        "summary": "Ein Beitrag gibt einen Überblick über Öffnungszeiten und Programm des Frankfurter Weihnachtsmarkts 2026; konkrete Angaben dazu enthält der vorliegende Auszug nicht.",
-        "why": "Der Markt läuft derzeit und ist ein unmittelbares Freizeitangebot in der Stadt; für einen Besuch sollten die aktuellen Öffnungszeiten vorab geprüft werden.",
-        "source": "Augsburger Allgemeine"
+        "horizon": "monate",
+        "summary": "Der Frankfurter J.P. Morgan Corporate Challenge ist für den 2. Juni 2027 angesetzt; auch im kommenden Jahr sollen die Erlöse an gemeinnützige Organisationen gehen.",
+        "why": "Wer mitlaufen möchte, kann den Termin vormerken; einen Anmeldestart oder weitere Teilnahmeinformationen nennt die Meldung nicht.",
+        "source": "FAZ"
       }
     ],
     "also": []
@@ -43,58 +43,66 @@
   "stadt": {
     "top": [
       {
-        "title": "Frankfurts Haushaltsentwurf 2027 sieht 325 Millionen Euro Defizit vor",
-        "url": "https://www.fnp.de/frankfurt/frankfurt-plant-mit-325-millionen-euro-minus-kaemmerin-fordert-sparpolitik-94639649.html",
-        "tag": "news",
-        "horizon": "aktuell",
-        "summary": "Stadtkämmerin Susanne Serke hat einen Haushaltsentwurf für 2027 mit einem Defizit von 325 Millionen Euro eingebracht; eine Reformkommission soll bis März ein Haushaltssicherungskonzept erarbeiten.",
-        "why": "Noch ist kein konkretes Sparpaket beschlossen, doch mögliche spätere Einschnitte bei städtischen Leistungen oder Ausgaben bleiben für den Alltag relevant.",
-        "source": "Frankfurter Neue Presse"
-      },
-      {
-        "title": "Kleinmarkthalle: Sanierung soll bis 2031 abgeschlossen sein",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVppOHJVWHFPQUM4a09MNk1VTDBXOUxZejhoV2JXQkZJd2VQeFM5ZThOVzRvd00zTUgwNzl4cEVyakRTejJVRlR3OHlkTWVGYjNWYk1PNE5uNzlCamdMQkU2dDFrTENSQmtYV0ZuTHU0eTFONGh5UDZaeHRoOXJmbWJwWTlnNFhBc2RycWRRZ3NRbDg0ZUlWeFVJTTA3ZkFZbEk2X1diM29rRFhrOTB4SEkwRWJpWFpENlR2akM3dnJjblRNS0JVeHlzQWRZelEtNERnbEZ3?oc=5",
-        "tag": "news",
-        "horizon": "monate",
-        "summary": "Die Sanierung der Frankfurter Kleinmarkthalle soll laut Beitrag bis 2031 abgeschlossen sein.",
-        "why": "Die Halle bleibt ein wichtiger Einkaufsort; für regelmäßige Besuche lohnt es sich, künftige Bauphasen und mögliche Einschränkungen im Blick zu behalten.",
-        "source": "FAZ"
-      },
-      {
-        "title": "Gellertsiedlung: ABG-Mieter warten vor der Sanierung auf Ersatzwohnungen",
-        "url": "https://www.fr.de/frankfurt/warten-auf-den-umzug-im-frankfurter-nordend-94640671.html",
-        "tag": "news",
-        "horizon": "monate",
-        "summary": "Mieter der städtischen ABG in der Gellertsiedlung im Nordend sollen wegen der Sanierung ausziehen; manche haben laut Beitrag noch kein neues Wohnungsangebot erhalten, obwohl die Arbeiten im Frühjahr beginnen sollen.",
-        "why": "Für Betroffene geht es um eine konkrete Umzugs- und Wohnungssuche; andere Mieter erhalten einen Einblick in die praktischen Folgen städtischer Sanierungen.",
-        "source": "Frankfurter Rundschau"
-      },
-      {
-        "title": "Unterführung an der Dreihäusergasse wieder freigegeben",
-        "url": "https://www.fr.de/frankfurt/bahn-gibt-unterfuehrung-an-der-dreihaeusergasse-frei-94640603.html",
+        "title": "A5-Unfall am Flughafen verursachte mehr als 20 Kilometer Stau",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/mehr-als-20-kilometer-stau-nach-unfall-auf-a5-bei-frankfurt-accg-201780640.html",
         "tag": "verkehr",
         "horizon": "aktuell",
-        "summary": "Die Bahn hat die Unterführung an der Dreihäusergasse nach weitgehendem Abschluss der Bauarbeiten am Betriebsgebäude am Eschersheimer Friedhof freigegeben; Restarbeiten dauern bis Ende Januar.",
-        "why": "Wer dort zu Fuß unterwegs ist, kann die Unterführung wieder nutzen, sollte aber bis zum Abschluss der Restarbeiten mit weiteren Arbeiten rechnen.",
-        "source": "Frankfurter Rundschau"
+        "summary": "Ein Lastwagen verlor am Morgen nahe dem Frankfurter Flughafen einen Reifen; vier Menschen wurden verletzt. Die betroffene Autobahnstrecke war mehrere Stunden gesperrt, der Stau war zeitweise länger als 20 Kilometer.",
+        "why": "Die Sperrung betrifft den Berufsverkehr am Flughafen und auf der A5, dürfte laut Meldung aber bereits aufgehoben sein.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Frankfurter Flughafen erwartet drei Millionen Reisende in den Weihnachtsferien",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/flughafen-frankfurt-was-fluggaeste-zum-start-in-die-weihnachtsferien-erwartet-201781438.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Für die Weihnachtsferien rechnet der Frankfurter Flughafen mit rund drei Millionen Fluggästen; wie früh Reisende eintreffen sollten, hängt laut Bericht auch vom Reiseziel ab.",
+        "why": "Wer in den Ferien ab Frankfurt fliegt, sollte die Hinweise der Fluggesellschaft zu Check-in und Ankunftszeit prüfen, da die Meldung keine einheitliche Empfehlung nennt.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Calisthenics-Anlage im Günthersburgpark bleibt nahe der Wohnhäuser",
+        "url": "https://www.fnp.de/frankfurt/guenthersburgpark-calisthenics-anlage-kommt-20-meter-vor-haustuer-und-bleibt-94641070.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Das Grünflächenamt lehnt die Beschwerde von Anwohnern der Wetteraustraße ab: Die geplante Fitnessanlage soll rund 20 Meter von ihren Häusern entfernt entstehen.",
+        "why": "Für Anwohner im Nordend steht fest, dass die Anlage am geplanten Standort bleibt; eine Verlegung ist vorerst nicht vorgesehen.",
+        "source": "Frankfurter Neue Presse"
       }
     ],
-    "also": []
+    "also": [
+      {
+        "title": "Rhein-Main soll für eine Milliarde Euro mehr als 100 neue S-Bahnen erhalten",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQU18zcjA5OUVNd2tMSDhNNXZOTlR5UkdiWFh5b3M0TjZQXzRjOUJwOHhWd3oySHhzTTR0TDJwTHR2Rkp5TXRLYzh0UW1PRFJmeVFlRlU5WFBoSTZWcWJfclhNVUI1YThzbjlTbUt5c2Jma19pblo0UXdmSG1KOXR5RWZxa2dSc1Nydkx0cXZPcVBHbklBSlhsWGJ0UUNmQUFNSXFkRWZlbzF0WVlDVjNObU1VVUNPNVBPaXdGeFpYVUwtd3BleGdFdWFYYzlYNXRzLUFZWlNqOTNNYngyMWRPZ29NdlhFa0NtaXV5VW5KRGx2THlSOU13ZU5jOU02QTBMeVR5M0hOQ2tWZw?oc=5",
+        "horizon": "monate",
+        "summary": "Für rund eine Milliarde Euro sollen im Rhein-Main-Gebiet mehr als 100 neue S-Bahnen beschafft werden; einen Zeitplan nennt der Kandidatentext nicht.",
+        "source": "Journal Frankfurt"
+      },
+      {
+        "title": "Lufthansa und Bahn bauen ICE-Service zum Frankfurter Flughafen aus",
+        "url": "https://www.fr.de/frankfurt/flughafen-frankfurt-lufthansa-und-bahn-mit-neuem-angebot-im-ice-94639615.html",
+        "horizon": "aktuell",
+        "summary": "Nach dem Aus von Zubringerflügen erweitern Lufthansa und Deutsche Bahn den Service für Umsteigegäste zum Flughafen Frankfurt, unter anderem mit einem reservierten Erste-Klasse-Wagen.",
+        "source": "Frankfurter Rundschau"
+      }
+    ]
   },
   "peking": {
     "top": [],
     "also": []
   },
   "jobs": {
-    "top": [],
-    "also": [
+    "top": [
       {
-        "title": "Energie- und Automatisierungsingenieur (能源管理及自动化工程师_DCCB)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163611199",
+        "title": "Senior Software Engineer, Backend – Grab, Peking",
+        "url": "https://jobs.smartrecruiters.com/Grab/744000150310200",
+        "tag": "stelle",
         "horizon": "aktuell",
-        "summary": "Bosch sucht in Peking einen Energie- und Automatisierungsingenieur (Associate); die Ausschreibung ist nur auf Chinesisch veröffentlicht und erwähnt Englisch.",
-        "source": "Bosch Group"
+        "summary": "Grab sucht in Peking einen „Senior Software Engineer, Backend“ auf Erfahrungsstufe Associate. Die international ausgeschriebene Stelle erwähnt Englisch.",
+        "why": "Die internationale Ausschreibung und der Hinweis auf Englisch passen zur Sprachsituation; fachlich ist es eine Backend-Stelle und damit weniger nah am DevOps-Schwerpunkt.",
+        "source": "Grab"
       }
-    ]
+    ],
+    "also": []
   }
 }
