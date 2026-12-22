@@ -1,0 +1,99 @@
+{
+  "tldr": [
+    "In Frankfurt gibt es an Heiligabend mehrere Angebote für Menschen, die den Abend nicht allein verbringen möchten.",
+    "Das Deutsche Architekturmuseum zeigt ein Londoner Slum-Diorama neu und frei begehbar; im Bolongaropalast sucht die Stadt einen Gastronomiepächter und will bezahlbare Preise sichern.",
+    "Für den China-Plan ist eine international ausgeschriebene Senior-SRE-Stelle in Peking der klarste passende Treffer."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": [
+      {
+        "title": "Frankfurter Weihnachtsmarkt zieht 2,4 Millionen Gäste an",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQlR0U3hfT0dDSEpxa3hyQmNzbm4yamNZYjRZX1prSjFnZlVId1lxNXFlWFJtU1paaWRESmduSWExU3BTMnBaQ0h1dUFwMVNXem94bnB1dVRVaHhQTW9UZEo4QTA1VTVFN1FKakFqQy1wdUF5Y290ZFk4Q3RIM3N3emdoSHA4bDZVYmxORjdPdHc2Vy1rVTVCSUNldDBXanc?oc=5",
+        "horizon": "aktuell",
+        "summary": "Der Frankfurter Weihnachtsmarkt zählte 2,4 Millionen Besucher und übertraf damit das Vorjahr; zugleich hielten viele Gäste ihre Ausgaben zurück.",
+        "source": "Frankfurter Rundschau"
+      }
+    ]
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Mehrere Frankfurter Anlaufstellen öffnen an Heiligabend",
+        "url": "https://www.fnp.de/frankfurt/nicht-allein-an-heiligabend-fuenf-orte-in-frankfurt-fuer-gemeinschaft-94649983.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "In Frankfurt öffnen an Heiligabend mehrere Orte für Menschen, die den Abend nicht allein verbringen möchten; an einem Ort ist auch eine Übernachtung möglich.",
+        "why": "Wer für den 24. Dezember Gesellschaft oder eine Übernachtungsmöglichkeit sucht, findet im Beitrag die konkreten Adressen.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "DAM macht Londoner Slum-Diorama frei begehbar",
+        "url": "https://www.fnp.de/frankfurt/londoner-slum-im-museum-dieses-diorama-zeigt-armut-wie-eine-theaterkulisse-94649975.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Das Deutsche Architekturmuseum zeigt ein Londoner Slum-Diorama neu und frei begehbar statt hinter Glas; von hinten ist die Konstruktion aus Holzplatten mit Bleistiftzeichnungen zu sehen.",
+        "why": "Für einen Museumsbesuch in Frankfurt bietet die neue Präsentation einen ungewöhnlichen Zugang zum Modell.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Stadt sucht Gastronomiepächter für den Bolongaropalast",
+        "url": "https://www.fr.de/frankfurt/bolongaropalast-frankfurt-stadt-sucht-paechter-fuer-gastronomie-94649594.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Nach jahrelangem Umbau sucht Frankfurt einen Betreiber für die Gastronomie im Bolongaropalast; Oberbürgermeister Mike Josef setzt auf bezahlbare Preise statt eines Luxuslokals.",
+        "why": "Wer den Palast künftig als gastronomischen Ort nutzen möchte, sollte die weitere Suche nach einem Pächter und dem späteren Angebot im Blick behalten.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Neues Restaurant Berger 15 eröffnet an der Berger Straße",
+        "url": "https://www.fr.de/frankfurt/ehemaliges-gennaro-an-der-berger-strasse-heisst-jetzt-berger-15-94649942.html",
+        "horizon": "aktuell",
+        "summary": "Das ehemalige Gennaro’s an der Berger Straße heißt nun Berger 15; der neue Betreiber hat Brunch und eine Mittagskarte ergänzt und bietet Pinsa mit Teig aus Italien an.",
+        "source": "Frankfurter Rundschau"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [
+      {
+        "title": "Senior Site Reliability Engineer bei Grab in Peking",
+        "url": "https://jobs.smartrecruiters.com/Grab/744000168457709",
+        "tag": "stelle",
+        "horizon": "aktuell",
+        "summary": "Grab sucht in Peking einen Senior Site Reliability Engineer; die Stelle ist international ausgeschrieben, nennt Englisch und ist als Erfahrungsstufe Associate eingestuft.",
+        "why": "Die internationale Ausschreibung und Englisch passen zur Sprachsituation; SRE liegt nahe am DevOps-Schwerpunkt, auch wenn die Einstufung Associate nicht zum Senior-Titel passt.",
+        "source": "Grab"
+      }
+    ],
+    "also": [
+      {
+        "title": "Bosch: Ingenieur für mobile Maschinen und Software in Peking",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164975604",
+        "tag": "stelle",
+        "horizon": "aktuell",
+        "summary": "Bosch sucht in Peking einen Ingenieur für Entwicklung von Systemen und Software mobiler Arbeitsmaschinen (行走机械系统与软件开发工程师_DCCB), Erfahrungsstufe Associate; die Ausschreibung ist nur auf Chinesisch veröffentlicht, erwähnt aber Englisch.",
+        "why": "Die Softwareentwicklung ist fachlich anschlussfähig, doch die chinesischsprachige Ausschreibung deutet auf den lokalen Markt; Englisch wird erwähnt, aber nicht ausdrücklich als Arbeitssprache oder Voraussetzung genannt.",
+        "source": "Bosch Group"
+      }
+    ]
+  }
+}
