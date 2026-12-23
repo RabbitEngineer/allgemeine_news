@@ -1,0 +1,97 @@
+{
+  "tldr": [
+    "An der Europa-Allee liegen die ersten Gleise für die U5-Verlängerung; Fahrgäste sollen voraussichtlich erst Ende 2029 einsteigen.",
+    "Die Stadt Frankfurt sucht für den Bolongaropalast in Höchst einen Gastronomiepächter und will bezahlbare Preise sichern.",
+    "Die Frankfurter Buchmesse soll künftig mehr Festival-Flair bekommen; konkrete Änderungen für Besucher sind noch nicht benannt."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [
+      {
+        "title": "Frankfurter Buchmesse soll stärker zum Festival werden",
+        "url": "",
+        "tag": "messe",
+        "horizon": "monate",
+        "summary": "Der neue Buchmesse-Chef will die Frankfurter Buchmesse stärker als Festival ausrichten; konkrete Programmpunkte oder Änderungen sind noch nicht genannt.",
+        "why": "Für Besucher könnte das künftig ein breiteres Kulturprogramm bedeuten, doch für die nächste Messe gibt es noch keine konkreten Planungen."
+      }
+    ],
+    "also": [
+      {
+        "title": "Frankfurter Weihnachtsmarkt hatte mehr Gäste, aber weniger Umsatz",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkNHNnBiNV9GUDdFNzczUnJBRFVXNWZvLTl6dXFJLW9TcGZPNndQLWFSZGhHeG42NW1yREN4VHVMbTdQb21RcUQ0Mk9qS0Y5S21GWlF3b29UbDZscW5zcG81b1dPdUFTVnpkZmhLSC1VdWhzWEQ3MWtmNWJUXzRtV1FPeWNtRTc4ZU52dnRPR2RsZUlaSlloZnBCcVEtblBBVUJacWcyMFotdzUwMC1pdVZHb1F1NXZ1SDZiUThDc0h0ZFB3TlpXa2xKcl9pQ0ZXa3lGcVFYb3VSRmE5R2NUWVh3?oc=5",
+        "horizon": "aktuell",
+        "summary": "Der Frankfurter Weihnachtsmarkt verzeichnete mehr Besucher, zugleich fiel der Umsatz geringer aus.",
+        "source": "hessenschau.de"
+      }
+    ]
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Erste Gleise für die U5-Verlängerung liegen in der Europa-Allee",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/u5-in-frankfurt-erste-gleise-ins-europaviertel-verlegt-accg-201796590.html",
+        "tag": "verkehr",
+        "horizon": "monate",
+        "summary": "Für die U5-Verlängerung ins Europaviertel liegen die ersten Gleise auf der Europa-Allee. Die Technik soll 2028 fertig sein, die ersten Fahrgäste werden voraussichtlich Ende 2029 erwartet.",
+        "why": "Für den Weg ins Europaviertel ändert sich kurzfristig nichts; die bessere U-Bahn-Anbindung ist erst Ende 2029 zu erwarten.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Frankfurt sucht Pächter für Gastronomie im Bolongaropalast",
+        "url": "https://www.fnp.de/frankfurt/bolongaropalast-frankfurt-stadt-sucht-paechter-fuer-gastronomie-94650008.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Nach dem Umbau sucht die Stadt für den Bolongaropalast in Höchst einen Gastronomiepächter. Oberbürgermeister Mike Josef fordert bezahlbare Preise statt eines Luxuslokals.",
+        "why": "Wer in Höchst ein neues Ausflugs- oder Gastronomieziel sucht, kann die Entwicklung im Blick behalten; ein Betreiber steht noch nicht fest.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Baustelle am Langen Franz lässt Fußgängern in der Buchgasse nur einen Meter",
+        "url": "https://www.fnp.de/frankfurt/nur-ein-meter-breit-baustelle-am-langen-franz-draengt-fussgaenger-zusammen-94651916.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "An der engsten Stelle in der Buchgasse ist der Fußweg wegen der Baustelle am Langen Franz nur einen Meter breit. Die Stadt lehnt eine Verschiebung des Bauzauns aus technischen Gründen ab.",
+        "why": "Wer durch die Buchgasse geht, muss mit einer engen Passage rechnen; eine Verbreiterung ist derzeit nicht vorgesehen.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Dortmunder Pilstreff schließt am 30. Dezember",
+        "url": "https://www.fr.de/frankfurt/dortmunder-pilstreff-schliesst-partei-spendiert-000-euro-freibier-zum-abschied-94651661.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Die Frankfurter Kneipe Dortmunder Pilstreff schließt nach 26 Jahren am 30. Dezember, weil die Wirtin in Rente geht; eine Nachfolge ist noch offen.",
+        "why": "Wer die Traditionskneipe noch besuchen möchte, hat dafür nur bis zum 30. Dezember Zeit.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Clementine Kinderhospital plant ab 2029 Neubau für Kinderpsychosomatik",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/clementine-kinderhospital-frankfurt-plant-neubau-fuer-kinder-psychosomatik-accg-201796840.html",
+        "horizon": "monate",
+        "summary": "Das Clementine Kinderhospital will von 2029 an einen Neubau für die Psychosomatik errichten; das Land Hessen übernimmt den Großteil der Kosten.",
+        "source": "FAZ Frankfurt"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
