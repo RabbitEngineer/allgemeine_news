@@ -1,0 +1,96 @@
+{
+  "tldr": [
+    "In Frankfurt sind ein wichtiger Fußweg am Grand Tower gesperrt und eine Baustelle in der Buchgasse lässt Fußgängern stellenweise nur einen Meter Platz.",
+    "Die Bäckerei Ewald in Fechenheim schließt heute nach 121 Jahren; die Räume sollen anschließend für ein Gemeinschaftsprojekt genutzt werden.",
+    "Der Zelda-Film kommt am 29. April 2027 in die deutschen Kinos."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [
+      {
+        "title": "Zelda-Film startet am 29. April in deutschen Kinos",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZjQ1M011SW54NU9xRnJsLXh1X3pHWGhicTdlTnd4SDhiQ2RpYlc3cmh0dG84Zjd0X0t2WENXTF9PWFlvbUJNVTIyQnY1UFNFMGd4WDBFdk9uUUhpMTJ1VlU3blNacnBkakN0ZExOVEJnQ0Jwc01rZk10RTBsYzF6ckVOUU93RERyalNYQ25tbDJmWW9t?oc=5",
+        "tag": "kino",
+        "horizon": "monate",
+        "summary": "Der Zelda-Film kommt am 29. April in Deutschland ins Kino; ein neuer Trailer und vier zusätzliche Rollen wurden vorgestellt.",
+        "why": "Der Kinostart liegt noch mehrere Monate voraus und könnte für Fans der Spielereihe einen frühen Termin für den Kinobesuch wert sein.",
+        "source": "Nintendo Connect"
+      }
+    ],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": [
+      {
+        "title": "Frankfurter Weihnachtsmarkt zählte 2,4 Millionen Besucher",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNlc3Z3dqSm9SWjFweVlvVXdDVGpCajNwQ18wN2FNcENhQ2t6T2puTUo5WFlTbFdqcEI5RzZqU0hHY09nQ0ZTRzFNek5UVGZjZ2JkY2dCT0E2cDhOYlVHYkMzYk5ERzZtRjIzQzlleEN2ZkgwY3JwSTJFa25qR0N0Qm9hXzg5QUNHUm9ReC0tNzhhYlR4RDhfRlE1MFg0c1RwMXdDSTlpaS1SQXRFd1dXMFFWRkt0cWhmdmZaUVNnQ1pFc0MtLVZIa09ubGlGNXhmZWd3VzRrMk0?oc=5",
+        "horizon": "aktuell",
+        "summary": "Der Frankfurter Weihnachtsmarkt 2026 zog 2,4 Millionen Besucher an, doch die Schausteller meldeten eine zurückhaltende Kauflaune und sinkende Umsätze.",
+        "source": "FAZ"
+      },
+      {
+        "title": "Frankfurter Buchmesse soll 2027 mehr Festival-Flair bekommen",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQemlKdmVaSEtXOE8tQzBVWE1IVExpMV9ZRXY5NGxGX3c5eHRDNm5xYk5zb21TQ3VCVmtZdU5OSXdmYWxKX0xVQXR3VE1IaWxSd0ZNN21KeXM0cWhkWkhwTy01dVNadDlaSUY0WHQtbDZtaFhYM2c4U0o3eVdHSTBJUTFYZ1E1MHZZMWJpVGRPM1RvcFVjX2dGQmdzQklWVzNaWFdJRlM4emFTbVdNT3pPU0RzaWJEVnNTODJXUTBwN2VPd1Ntb2ZPUVZBZUVWbWktTDlCTDFreHUxNHRjRDdhQQ?oc=5",
+        "horizon": "monate",
+        "summary": "Der neue Direktor möchte die Frankfurter Buchmesse 2027 stärker als Festival gestalten und erwägt dafür prominente Gäste wie Barack Obama und die Kaulitz-Brüder.",
+        "source": "t-online – Frankfurt"
+      }
+    ]
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Fußweg am Grand Tower gesperrt: Passanten müssen Umwege nehmen",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/streit-um-fussweg-am-grand-tower-tausende-muessen-in-frankfurt-einen-umweg-laufen-accg-201802573.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Die Eigentümer des Frankfurter Grand Tower verhindern, dass Fußgänger den Weg vor dem Gebäude nutzen; dadurch müssen Tausende Passanten um den Wohnturm herumgehen.",
+        "why": "Wer dort zu Fuß unterwegs ist, sollte den Umweg einplanen; betroffen ist ein Weg, den täglich viele Menschen nutzen.",
+        "source": "FAZ Frankfurt"
+      },
+      {
+        "title": "Baustelle in der Buchgasse lässt Fußgängern nur einen Meter",
+        "url": "https://www.fr.de/frankfurt/nur-ein-meter-breit-baustelle-am-langen-franz-draengt-fussgaenger-zusammen-94652355.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "An der Baustelle am Langen Franz ist die engste Stelle in der Buchgasse nur einen Meter breit; die Stadt lehnt eine Verschiebung des Bauzauns aus technischen Gründen ab.",
+        "why": "Wer die Buchgasse zu Fuß nutzt, muss mit engem Durchkommen rechnen; eine Änderung der Baustellenführung ist derzeit nicht vorgesehen.",
+        "source": "Frankfurter Rundschau"
+      },
+      {
+        "title": "Bäckerei Ewald in Fechenheim schließt nach 121 Jahren",
+        "url": "https://www.fnp.de/frankfurt/baeckerei-ewald-schliesst-nach-121-jahren-inhaber-sucht-nachfolge-ideen-94653373.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Die Bäckerei Ewald in Fechenheim öffnet am 24. Dezember zum letzten Mal; Inhaber Rainer Ewald möchte die Räume danach für ein Gemeinschaftsprojekt nutzen.",
+        "why": "Für Kundinnen und Kunden in Fechenheim ist heute die letzte Gelegenheit, dort einzukaufen; für die Räume wird noch eine neue Nutzung gesucht.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ],
+    "also": [
+      {
+        "title": "Städel vereint eine seit 100 Jahren getrennte Madonna-Gruppe",
+        "url": "https://www.fr.de/frankfurt/700-jahre-alte-madonna-komplettiert-jetzt-winkt-das-jesuskind-den-koenigen-zu-94653383.html",
+        "horizon": "aktuell",
+        "summary": "Das Städel hat eine rund 700 Jahre alte Madonna erworben und damit ein Ensemble wieder zusammengeführt, dessen Teile seit etwa 100 Jahren getrennt waren.",
+        "source": "Frankfurter Rundschau"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
