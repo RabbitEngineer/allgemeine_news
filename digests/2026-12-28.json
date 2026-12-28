@@ -1,0 +1,79 @@
+{
+  "tldr": [
+    "Die A3-Baustelle bei Frankfurt-Süd soll noch bis Dezember 2028 dauern.",
+    "Frankfurt liegt in einem Mietmarkt-Ranking auf Platz vier; konkrete Mietpreise nennt der Beitrag nicht.",
+    "Lufthansa-Flugbegleiter haben die Tarifeinigung abgelehnt, sodass mögliche Folgen für den Flugverkehr noch offen sind."
+  ],
+  "immobilien": {
+    "top": [
+      {
+        "title": "Frankfurt liegt in einem Mietmarkt-Ranking auf Platz vier",
+        "url": "https://www.fr.de/frankfurt/wohnungssuche-frankfurt-auf-platz-karben-stuermt-top-10-94654816.html",
+        "tag": "preise",
+        "horizon": "aktuell",
+        "summary": "Frankfurt behauptet in einem Mietmarkt-Ranking Platz vier. Der Beitrag nennt keine konkreten Mieten oder Angebotszahlen.",
+        "why": "Die Platzierung deutet auf einen umkämpften Markt hin, ersetzt aber keine Prüfung aktueller Mieten und verfügbarer Wohnungen.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "A3-Baustelle bei Frankfurt-Süd soll bis Dezember 2028 dauern",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQWk9Bd1ZaQ3NQbm1uN0pXVDVnbUxMLU1nV181UkNTTk41R1RialJqWFF6WkVuU1ZyRFdhci1QOXpZUC1rWmJMQV9Edk5yQVd3QVdDbzZRaWpKUVRsclc1dnQ4RldZOWFIVWlSX3dtTEk1R1B0UG5nS0lrZnNWZERUUTRURkpCVkoyY3hoYWIyeHJGV0Jpa2EyQnhWM0RRWVhkazFDdnljQ1ZBa2tWVlFmcTFTaS1oamVVOG84U201VHRaQnkwTno0V1REclpSbEJoaDh5R3o2TXhMTXVWTkpKSnQ4U25GbngyOVpxMElvRFpEWXViRDF0MVNvWl8ydWoxN0hRVk5QbTdJdWFZT1JmQWp3cmxYNU9ma3B2S05ITWUxNG1peVdhemNjS2ZrWVV6T1JSYWQxa2xYWFo4OEFpVy1La1VwN0p3SE5NcFB3SGkwZVRUUGJWRFBEN2xDZWFhNjRJR3NXVnh1ZkJuaVA0QUV3YVljU3YzbUtIMUFISmZXY1dKRmNpdnpiQmN4UDA?oc=5",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Die Dauerbaustelle auf der A3 bei Frankfurt-Süd soll bis Dezember 2028 bestehen bleiben.",
+        "why": "Wer regelmäßig über die A3 im Süden Frankfurts fährt, sollte die Baustelle langfristig in der Routenplanung berücksichtigen.",
+        "source": "News.de"
+      },
+      {
+        "title": "Tafelklavier im Historischen Museum wird auf NS-Raubkunst geprüft",
+        "url": "https://www.fr.de/frankfurt/tafelklavier-von-1779-im-historischen-museum-frankfurt-koennte-ns-raubgut-sein-94656030.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Ein Tafelklavier von 1779 gelangte 1942 in die Sammlung des Historischen Museums; seine Herkunft ist ungeklärt. Eine Forscherin untersucht nun rund 120 Objekte auf verdächtige Provenienz.",
+        "why": "Die laufende Prüfung kann Aufschluss darüber geben, ob Stücke aus der Museumssammlung NS-verfolgungsbedingt entzogen wurden.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Lufthansa-Flugbegleiter lehnen Tarifeinigung ab",
+        "url": "https://www.hessenschau.de/wirtschaft/lufthansa-flugbegleiter-lehnen-tarifeinigung-ab-v1,lufthansa-ufo-106.html",
+        "horizon": "aktuell",
+        "summary": "Mehr als die Hälfte der Ufo-Mitglieder stimmte gegen den Tarifvertrag; wie es weitergeht, ist offen.",
+        "source": "hessenschau.de"
+      },
+      {
+        "title": "Ein neues Buch führt durch Frankfurts Hinterhöfe und Nebengassen",
+        "url": "https://www.fnp.de/frankfurt/stadtwanderer-zeigt-frankfurt-von-seiner-rueckseite-hinterhoefe-statt-skyline-94655541.html",
+        "horizon": "aktuell",
+        "summary": "Stefan Geyers neuer Band führt durch Frankfurts Nebengassen und Industriebrachen bis nach Gateway Gardens.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
