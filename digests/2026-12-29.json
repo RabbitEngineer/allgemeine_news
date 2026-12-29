@@ -1,0 +1,61 @@
+{
+  "tldr": [
+    "Frankfurt bereitet sich mit zusätzlichen Einsatzkräften und Böllerverbotszonen auf Silvester vor.",
+    "Die Stadt plant Scan-Autos, die Falschparker automatisch erfassen sollen."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurt verstärkt Silvester-Einsatz und richtet Böllerverbotszonen ein",
+        "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-grossaufgebot-an-einsatzkraeften-boellerverbote-und-vandalismus-schutz-94656105.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Zum Jahreswechsel setzt Frankfurt auf zusätzliche Einsatzkräfte, Böllerverbotszonen und Schutzmaßnahmen gegen Vandalismus.",
+        "why": "Wer draußen feiert, sollte sich vorab über die örtlichen Verbotszonen informieren und mit verstärkten Sicherheitsmaßnahmen rechnen.",
+        "source": "Frankfurter Rundschau"
+      },
+      {
+        "title": "Frankfurt plant Scan-Autos gegen Falschparker",
+        "url": "https://www.fnp.de/frankfurt/scan-autos-in-frankfurt-stadt-plant-digitale-parkkontrollen-94655815.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Die Stadt plant, Falschparker künftig mit Kameras auf Scan-Autos automatisch zu erfassen; mit der Parkraumüberwachung erzielt Frankfurt bereits Millioneneinnahmen.",
+        "why": "Noch ist der Einsatz nur geplant, doch bei Umsetzung könnte Falschparken in Frankfurt leichter und systematischer geahndet werden.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ],
+    "also": [
+      {
+        "title": "Biber werden am Frankfurter Mainufer immer mutiger",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/biber-in-frankfurt-faellen-baeume-und-spazieren-am-mainufer-accg-201809351.html",
+        "horizon": "aktuell",
+        "summary": "Fachleute beobachten, dass Biber in Frankfurt nicht nur häufiger, sondern auch mutiger werden; ihre Spuren sind seit einigen Jahren an vielen Stellen zu entdecken.",
+        "source": "FAZ Frankfurt"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
