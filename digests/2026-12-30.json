@@ -1,0 +1,86 @@
+{
+  "tldr": [
+    "Frankfurter Bahnen und Busse fahren an Silvester teils eingeschränkt; für die Heimfahrt sollte der Fahrplan geprüft werden.",
+    "In Alt-Sachsenhausen gilt die Waffenverbotszone nun auch an Feiertagen und damit auch in der Silvesternacht.",
+    "Frankfurter Häuser bleiben für Käufer teuer: Für 100.000 Euro gibt es laut einem Bericht nur rund 20 Quadratmeter."
+  ],
+  "immobilien": {
+    "top": [
+      {
+        "title": "Frankfurter Häuser bleiben teuer: 100.000 Euro für 20 Quadratmeter",
+        "url": "https://www.fnp.de/frankfurt/fuer-100-000-euro-gibt-es-in-frankfurt-nur-20-quadratmeter-haus-94658260.html",
+        "tag": "preise",
+        "horizon": "aktuell",
+        "summary": "Im ersten Halbjahr 2026 wurde in Frankfurt kein einziges Neubau-Eigenheim verkauft. Für 100.000 Euro gibt es laut dem Bericht nur etwa 20 Quadratmeter Haus.",
+        "why": "Für Kaufinteressierte ist das ein deutlicher Hinweis auf die hohen Einstiegskosten; Neubau-Eigenheime waren im ersten Halbjahr praktisch kein Markt.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ],
+    "also": []
+  },
+  "events": {
+    "top": [],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Frankfurter Nahverkehr fährt an Silvester teils eingeschränkt",
+        "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-fahrplan-fuer-bahn-und-busse-94657485.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "An Silvester sind Bahnen und Busse in Frankfurt weitgehend unterwegs; U-Bahnen fahren mit mehr Wagen, manche Busse beenden ihren Betrieb früher.",
+        "why": "Für die Heimfahrt nach den Silvesterfeiern sollte der Fahrplan der jeweiligen Linie geprüft werden, besonders bei späteren Busverbindungen.",
+        "source": "Frankfurter Rundschau"
+      },
+      {
+        "title": "Waffenverbotszone in Alt-Sachsenhausen gilt jetzt auch an Feiertagen",
+        "url": "https://www.fr.de/frankfurt/waffenverbotszone-frankfurt-neue-regeln-in-alt-sachsenhausen-94657544.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Frankfurt hat die Waffenverbotszone in Alt-Sachsenhausen auf Feiertage ausgeweitet; das Messerverbot gilt damit auch in der Silvesternacht.",
+        "why": "Wer an Silvester in Alt-Sachsenhausen unterwegs ist, muss das Verbot beachten und sollte keine Messer oder sonstigen verbotenen Waffen mitführen.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Café Buttergelb eröffnet im früheren Strandcafé im Nordend",
+        "url": "https://www.fnp.de/frankfurt/buttergelb-eroeffnet-im-ehemaligen-strandcafe-nach-monatelanger-arbeit-94657331.html",
+        "horizon": "aktuell",
+        "summary": "Im Nordend hat das Café Buttergelb im früheren Strandcafé eröffnet; das Konzept orientiert sich an Weinbars in Barcelona.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Spielzeug-Tauschschrank aus Griesheim soll in weitere Stadtteile kommen",
+        "url": "https://www.fnp.de/frankfurt/griesheimer-kinder-tauschschrank-macht-in-frankfurt-schule-94658350.html",
+        "horizon": "aktuell",
+        "summary": "Eine als Tauschschrank genutzte Telefonzelle in Griesheim dient als Vorbild: Auch Kalbach-Riedberg und Sachsenhausen wollen Spielzeug und Bücher auf diese Weise tauschen.",
+        "source": "Frankfurter Neue Presse"
+      },
+      {
+        "title": "Frankfurter Klimabonus fördert inzwischen jede dritte Solaranlage",
+        "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurts-klimabonus-jede-dritte-solaranlage-mit-stadtfoerderung-accg-201812542.html",
+        "horizon": "aktuell",
+        "summary": "Das 2023 gestartete Frankfurter Klimabonus-Programm unterstützt neben Begrünung und Zisternen vor allem Solaranlagen; inzwischen wird damit jede dritte Solaranlage gefördert.",
+        "source": "FAZ Frankfurt"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [],
+    "also": []
+  }
+}
