@@ -1,0 +1,82 @@
+{
+  "tldr": [
+    "Am Frankfurter Flughafen sind wegen der Lage im Nahen Osten Flüge gestrichen; Lufthansa setzt Verbindungen zu sechs Zielen bis einschließlich Montag aus.",
+    "Eine international ausgeschriebene Backend-Stelle bei Grab in Peking nennt Englisch und ist auf Associate-Niveau angesiedelt.",
+    "Im Frankfurter Nizza-Park setzt die Stadt nach einem Vorfall auf häufigere Rundgänge statt eines Warnsignals vor dem Schließen."
+  ],
+  "immobilien": {
+    "top": [],
+    "also": []
+  },
+  "events": {
+    "top": [
+      {
+        "title": "Fantasy Filmfest White Nights zeigt „Pacific“ am 29. Januar in Frankfurt",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Z0Tjg2R1ZQX0I5VEFyTEYwdXgyakt0bEIyYXdfY0dLOWUzaDY2M2NIWmg0aURHY1lyeDY4ZXV3dVhjdklDRmIySlpaNmZNd3MwMUdtYkZ0TG84Wm9IT3VZWjhEM0phMmtPV0F2N2FZLXQ0VkJXcjBmR2RINzRvejBRWUtkUUdCbFpBeVZqYV9nWnA4QnBDWWRB?oc=5",
+        "tag": "kino",
+        "horizon": "wochen",
+        "summary": "„Pacific“ läuft als Deutschlandpremiere beim Fantasy Filmfest White Nights am 29. Januar 2027 in Frankfurt; der Film wird in spanischer Originalfassung mit Untertiteln gezeigt.",
+        "why": "Der Termin bietet einen lokalen Festivalbesuch; Angaben zu Kino, Kartenverkauf und Vorverkaufsstart enthält die Meldung nicht.",
+        "source": "Rausgegangen"
+      }
+    ],
+    "also": []
+  },
+  "sport": {
+    "top": [],
+    "also": []
+  },
+  "messen": {
+    "top": [],
+    "also": []
+  },
+  "stadt": {
+    "top": [
+      {
+        "title": "Nahost-Krise: Lufthansa streicht Flüge ab Frankfurt bis Montag",
+        "url": "https://www.hessenschau.de/wirtschaft/lufthansa-streicht-fluege-in-krisenregion-wegen-iran-krieg-v1,lufthansa-fluege-iran-krieg-100.html",
+        "tag": "verkehr",
+        "horizon": "aktuell",
+        "summary": "Am Frankfurter Flughafen wurden neun Flüge gestrichen; die Lufthansa-Gruppe fliegt bis einschließlich Montag sechs Ziele im Nahen Osten nicht an. Auch Condor streicht Verbindungen.",
+        "why": "Wer in den kommenden Tagen ab Frankfurt in die Region reisen will, sollte den Flugstatus direkt bei der Airline prüfen und mit Ausfällen rechnen.",
+        "source": "hessenschau.de"
+      },
+      {
+        "title": "Nizza-Park: Frankfurt setzt beim Schließen auf zusätzliche Rundgänge",
+        "url": "https://www.fr.de/frankfurt/ab-nizza-park-bleibt-stumm-frankfurt-lehnt-warnsignal-vor-schliessung-94661210.html",
+        "tag": "news",
+        "horizon": "aktuell",
+        "summary": "Nachdem im Sommer vier Senioren 45 Minuten im Frankfurter Nizza eingeschlossen waren, lehnt die Stadt ein Warnsignal vor der Schließung ab und setzt stattdessen auf ausgeweitete Rundgänge.",
+        "why": "Wer den Park spät nutzt, sollte weiterhin auf die Schließzeiten achten; ein zusätzliches Warnsignal ist nicht geplant.",
+        "source": "Frankfurter Rundschau"
+      }
+    ],
+    "also": [
+      {
+        "title": "Schönhofviertel fordert direkten Zugang zum Westbahnhof",
+        "url": "https://www.fnp.de/frankfurt/350-meter-luftlinie-km-umweg-schoenhofviertel-wartet-auf-bahnhofs-anbindung-94659638.html",
+        "horizon": "aktuell",
+        "summary": "Der offizielle Weg vom Schönhofviertel zum Westbahnhof ist 1,3 Kilometer lang, obwohl der Bahnhof nur 350 Meter Luftlinie entfernt liegt; der Ortsbeirat fordert eine direkte Verbindung, ein konkretes Bauvorhaben gibt es noch nicht.",
+        "source": "Frankfurter Neue Presse"
+      }
+    ]
+  },
+  "peking": {
+    "top": [],
+    "also": []
+  },
+  "jobs": {
+    "top": [
+      {
+        "title": "Backend Software Engineer bei Grab in Peking (Associate)",
+        "url": "https://jobs.smartrecruiters.com/Grab/744000150310200",
+        "tag": "stelle",
+        "horizon": "aktuell",
+        "summary": "Grab sucht in Peking einen Senior Software Engineer, Backend auf Associate-Niveau. Die international ausgeschriebene Stelle erwähnt Englisch; Angaben zu Visumsponsoring oder Umzug fehlen.",
+        "why": "Die internationale Ausschreibung und der Hinweis auf Englisch sind für die Sprachsituation günstig; fachlich passt Backend-Erfahrung, aber Visa- und Umzugshilfe sind nicht ausgewiesen.",
+        "source": "Grab"
+      }
+    ],
+    "also": []
+  }
+}
